@@ -176,6 +176,17 @@ const handleLogin = async () => {
             Regístrese aquí
           </router-link>
         </p>
+        <p class="text-muted small mb-0 mt-2">
+          <a
+            href="/manual/registro_instructor/registro_instructor.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-primary text-decoration-none fw-semibold d-inline-flex align-items-center gap-1"
+          >
+            <i class="fas fa-book-open"></i>
+            <span class="text-decoration-underline">Como registrarme como instructor</span>
+          </a>
+        </p>
       </div>
     </div>
   </div>
